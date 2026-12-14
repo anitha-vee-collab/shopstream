@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- ShopStream additions ----
+
+# Secrets and local config (NEVER commit these)
+.env
+*.pem
+profiles.yml
+*.p8
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Python virtual environments
+.venv/
+venv/
+dbt-env/
+
+# Local data and OS/editor junk
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
