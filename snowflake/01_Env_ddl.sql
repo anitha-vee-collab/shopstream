@@ -1,0 +1,20 @@
+-- 1. A small warehouse that shuts itself off quickly (protects your trial credits)
+USE ROLE ACCOUNTADMIN;
+
+CREATE WAREHOUSE IF NOT EXISTS SHOPSTREAM_WH
+  WAREHOUSE_SIZE = 'XSMALL'
+  AUTO_SUSPEND = 60          -- seconds idle before it pauses
+  AUTO_RESUME = TRUE
+  INITIALLY_SUSPENDED = TRUE;
+
+-- 2. The project database and the first schema
+CREATE DATABASE IF NOT EXISTS SHOPSTREAM;
+CREATE SCHEMA IF NOT EXISTS SHOPSTREAM.RAW;
+
+-- 3. Point your session at them and verify
+USE WAREHOUSE SHOPSTREAM_WH;
+USE DATABASE SHOPSTREAM;
+USE SCHEMA RAW;
+
+SELECT CURRENT_WAREHOUSE(), CURRENT_DATABASE(), CURRENT_SCHEMA(), CURRENT_ROLE();
+
