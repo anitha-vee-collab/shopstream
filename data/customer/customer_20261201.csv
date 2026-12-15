@@ -1,0 +1,13 @@
+customer_id,first_name,last_name,email,city,state,segment,updated_at
+C001,Maya,Patel,maya.patel@example.com,Dallas,TX,Standard,2026-12-01 08:00:00
+C002,Liam,Johnson,liam.johnson@example.com,Plano,TX,Premium,2026-12-01 08:00:00
+C003,Sofia,Garcia,sofia.garcia@example.com,Austin,TX,Standard,2026-12-01 08:00:00
+C004,Noah,Williams,noah.williams@example.com,Houston,TX,Standard,2026-12-01 08:00:00
+C005,Ava,Brown,ava.brown@example.com,Frisco,TX,Premium,2026-12-01 08:00:00
+C006,Ethan,Davis,Ethan.Davis@Example.COM,San Antonio,TX,Standard,2026-12-01 08:00:00
+C007,Isabella,Martinez,isabella.martinez@example.com,Irving,TX,Standard,2026-12-01 08:00:00
+C008,Mason,Lee,mason.lee@example.com,Denton,TX,Premium,2026-12-01 08:00:00
+C009,Olivia,Nguyen,olivia.nguyen@example.com,Fort Worth,TX,Standard,2026-12-01 08:00:00
+C010,James,Wilson,james.wilson@example.com,Round Rock,TX,Standard,2026-12-01 08:00:00
+C011,Emma,Anderson,emma.anderson@example.com,McKinney,TX,Premium,2026-12-01 08:00:00
+C012,Lucas,Thomas,lucas.thomas@example.com,Arlington,TX,Standard,2026-12-01 08:00:00

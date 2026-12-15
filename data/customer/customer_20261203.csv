@@ -1,0 +1,4 @@
+customer_id,first_name,last_name,email,city,state,segment,updated_at
+C003,Sofia,Garcia,sofia.garcia@example.com,Denver,CO,Premium,2026-12-03 09:50:00
+C005,Ava,Brown,ava.brown@example.com,Frisco,TX,VIP,2026-12-03 13:10:00
+C015,Jack,Walker,jack.walker@example.com,Houston,TX,Standard,2026-12-03 15:25:00
