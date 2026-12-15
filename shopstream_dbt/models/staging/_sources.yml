@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: SHOPSTREAM
+    schema: RAW
+    tables:
+      - name: customer
+        description: "Daily incremental customer files loaded from S3 via COPY INTO"
