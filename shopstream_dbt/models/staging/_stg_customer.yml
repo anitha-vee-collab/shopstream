@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: stg_customer
+    description: >
+      Cleaned, typed customer records from RAW.CUSTOMER.
+      1:1 with RAW: one row per customer per version (day-file).
+      Grain: customer_id + updated_at.
+
+    data_tests:
+      - dbt_utils.unique_combination_of_columns:
+          arguments:
+            combination_of_columns:
+              - customer_id
+              - updated_at
+
+    columns:
+      - name: customer_id
+        description: "Business key from the source system (e.g. C003). NOT unique here - one row per version."
+        data_tests:
+          - not_null
+          
+      - name: email
+        description: "Lower-cased, trimmed email. Sensitive - will be masked in Module 8c."
+        data_tests:
+          - not_null
+
+      - name: segment
+        description: "Customer segment, initcap'd."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Standard', 'Premium', 'Vip']
+
+      - name: updated_at
+        description: "Source-system change timestamp. Drives SCD2 versioning."
+        data_tests:
+          - not_null
+
+      - name: file_date
+        description: "Partition date parsed from the S3 path (dt=YYYY-MM-DD)."
+        data_tests:
+          - not_null
+
+      - name: source_file_name
+        description: "Full S3 path of the file this row was loaded from (lineage)."
