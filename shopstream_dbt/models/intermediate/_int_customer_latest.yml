@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: int_customer_latest
+    description: >
+      Latest version of each customer as of var('run_date').
+      Grain: one row per customer_id. Feeds the customer snapshot.
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null

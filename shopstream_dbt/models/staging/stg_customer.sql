@@ -12,7 +12,7 @@ renamed as
     lower(trim(email)) as email,
     initcap(trim(city)) as city,
     upper(trim(state)) as state,
-    initcap(trim(segment)) as segment,
+    upper(trim(segment)) as segment,
     updated_at,
     _file_name as source_file_name,
     _file_row_number as source_file_row_number,
